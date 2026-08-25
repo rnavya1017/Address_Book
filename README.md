@@ -629,59 +629,6 @@ This project demonstrates:
 
 ---
 
-# 🌿 Git Branch Strategy
-
-The project can follow the following professional branch structure:
-
-```text
-main
-│
-├── feature/contact-module
-├── feature/address-module
-├── feature/database-config
-├── feature/spring-configuration
-├── feature/testing
-└── docs/project-documentation
-```
-
-### `main`
-
-Contains stable and working code.
-
-### Feature Branches
-
-Used to develop individual modules independently.
-
-Example:
-
-```text
-feature/contact-module
-feature/address-module
-```
-
-### Documentation Branch
-
-Used for README and project documentation updates.
-
----
-
-# 📝 Commit Convention
-
-The project follows meaningful commit messages.
-
-Examples:
-
-```text
-feat: add contact model
-feat: implement contact CRUD operations
-feat: add address management module
-fix: handle invalid contact ID
-docs: add project documentation
-refactor: improve DAO structure
-config: add Spring MVC configuration
-```
-
----
 
 # 🔮 Future Enhancements
 
@@ -716,9 +663,4 @@ Developed as part of Java, Spring Framework, JDBC, and database learning.
 
 ---
 
-## ⭐ Support
-
-If you found this project useful, consider giving the repository a **star ⭐**.
-
-Feel free to explore, learn from, and contribute to the project.
 
